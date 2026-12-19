@@ -1,0 +1,471 @@
+[
+  {
+    "id": "O1",
+    "chapter": "LegendPlex Analyzer",
+    "text": "Can you trust a concentration when the gate misses the beads?",
+    "start": 0.0,
+    "duration": 5.3
+  },
+  {
+    "id": "O2",
+    "chapter": "LegendPlex Analyzer",
+    "text": "Follow the signal through LegendPlex Analyzer, and see how you can put the Assistant to work.",
+    "start": 5.3,
+    "duration": 7.4
+  },
+  {
+    "id": "A1",
+    "chapter": "The assay",
+    "text": "Imagine holding a whole panel of protein measurements in a single well. How do you tell them apart?",
+    "start": 15.1,
+    "duration": 7.3
+  },
+  {
+    "id": "A2",
+    "chapter": "The assay",
+    "text": "Start with size. Here you have small beads and large beads, each with different levels of red classification dye.",
+    "start": 22.4,
+    "duration": 7.7
+  },
+  {
+    "id": "A3",
+    "chapter": "The assay",
+    "text": "Together, size and brightness give you a bead code. Your kit tells you which analyte goes with that code.",
+    "start": 30.1,
+    "duration": 7.7
+  },
+  {
+    "id": "A4",
+    "chapter": "The assay",
+    "text": "Look closer. Each bead population carries a capture antibody for its own target. Watch the analyte bind.",
+    "start": 37.8,
+    "duration": 6.933333
+  },
+  {
+    "id": "A5",
+    "chapter": "The assay",
+    "text": "A biotinylated detection antibody binds a second site on the captured analyte. Now you have a sandwich.",
+    "start": 44.733333,
+    "duration": 6.933333
+  },
+  {
+    "id": "A6",
+    "chapter": "The assay",
+    "text": "Streptavidin coupled to phycoerythrin binds the biotin. The more analyte you capture, the brighter the reporter signal.",
+    "start": 51.666667,
+    "duration": 6.933333
+  },
+  {
+    "id": "A7",
+    "chapter": "The assay",
+    "text": "As each bead passes through the cytometer, you use forward and side scatter to separate the size classes.",
+    "start": 58.6,
+    "duration": 7.3
+  },
+  {
+    "id": "A8",
+    "chapter": "The assay",
+    "text": "Within each size, the classification dye gives you identity. The reporter tells you how much analyte that bead bound.",
+    "start": 65.9,
+    "duration": 7.7
+  },
+  {
+    "id": "B1",
+    "chapter": "The statistics",
+    "text": "Take the beads of one identity in one well. Line them up by reporter brightness, and a distribution takes shape.",
+    "start": 76.0,
+    "duration": 8.1
+  },
+  {
+    "id": "B2",
+    "chapter": "The statistics",
+    "text": "For a compact population like this, you normally use the median of the main group. Half the readings sit on either side.",
+    "start": 84.1,
+    "duration": 8.9
+  },
+  {
+    "id": "B3",
+    "chapter": "The statistics",
+    "text": "To turn that signal into a concentration, you need standards from this plate. Each standard well contributes its own point.",
+    "start": 93.0,
+    "duration": 8.1
+  },
+  {
+    "id": "B4",
+    "chapter": "The statistics",
+    "text": "Fit a four parameter logistic curve. On a logarithmic concentration axis, you can see its symmetric rise between the plateaus.",
+    "start": 101.1,
+    "duration": 8.1
+  },
+  {
+    "id": "B5",
+    "chapter": "The statistics",
+    "text": "A five parameter curve can bend asymmetrically. With enough levels, an eff test helps the program choose between the fits.",
+    "start": 109.2,
+    "duration": 8.1
+  },
+  {
+    "id": "B6",
+    "chapter": "The statistics",
+    "text": "Now bring back your sample. Trace its signal across to the fitted curve, then drop straight down to read the concentration.",
+    "start": 117.3,
+    "duration": 8.5
+  },
+  {
+    "id": "B7",
+    "chapter": "The statistics",
+    "text": "How low can you go? The estimated limit of detection tells you when a signal can be distinguished from blank noise.",
+    "start": 125.8,
+    "duration": 8.5
+  },
+  {
+    "id": "B8",
+    "chapter": "The statistics",
+    "text": "Quantification asks more. Standard recovery and predicted precision help set the lower and upper limits of the range you see in teal.",
+    "start": 134.3,
+    "duration": 8.9
+  },
+  {
+    "id": "B9",
+    "chapter": "The statistics",
+    "text": "Finally, multiply the concentration in the well by your dilution factor. That gives you the estimate for the original sample.",
+    "start": 143.2,
+    "duration": 8.1
+  },
+  {
+    "id": "S1",
+    "chapter": "Opening a plate",
+    "text": "You can run LegendPlex Analyzer in your browser, on your computer. Everything you see here uses simulated plates.",
+    "start": 153.7,
+    "duration": 7.3
+  },
+  {
+    "id": "S2",
+    "chapter": "Opening a plate",
+    "text": "Put the files for one plate in a folder, with one file per well. You can drop them here, or enter the path.",
+    "start": 161.0,
+    "duration": 9.266667
+  },
+  {
+    "id": "S3",
+    "chapter": "Opening a plate",
+    "text": "Open the files. Here the program finds a single classification peak. That fits a kit for one analyte.",
+    "start": 170.266667,
+    "duration": 7.3
+  },
+  {
+    "id": "P1",
+    "chapter": "Plate",
+    "text": "Your map is still empty. You could import a layout, or you can switch on the optional Assistant.",
+    "start": 179.966667,
+    "duration": 7.3
+  },
+  {
+    "id": "P2",
+    "chapter": "Plate",
+    "text": "Check the badge. This model runs locally. On Plate, you send text, including sample labels. Keep personal details out of chat.",
+    "start": 187.266667,
+    "duration": 9.266667
+  },
+  {
+    "id": "P3",
+    "chapter": "Plate",
+    "text": "Tell it what kit you used. Watch what happens when you type that you only measured interleukin six.",
+    "start": 196.533333,
+    "duration": 7.3
+  },
+  {
+    "id": "P4",
+    "chapter": "Plate",
+    "text": "The files can’t tell you a bead code from a lone peak. You need that assignment from your kit.",
+    "start": 203.833333,
+    "duration": 7.7
+  },
+  {
+    "id": "P5",
+    "chapter": "Plate",
+    "text": "Give the top standard in nanograms per milliliter. Ask for picograms per milliliter in the panel.",
+    "start": 211.533333,
+    "duration": 6.533333
+  },
+  {
+    "id": "P6",
+    "chapter": "Plate",
+    "text": "Look at the conversion. Ten nanograms per milliliter becomes ten thousand picograms per milliliter. The draft still lacks a code.",
+    "start": 218.066667,
+    "duration": 7.7
+  },
+  {
+    "id": "P7",
+    "chapter": "Plate",
+    "text": "Make the link explicit. Interleukin six is on bead bee four. Describe your duplicate standards and put the blank in row A.",
+    "start": 225.766667,
+    "duration": 8.9
+  },
+  {
+    "id": "P8",
+    "chapter": "Plate",
+    "text": "Check the blue fields against your lot certificate. The tags tell you which values came from you and which came from the files.",
+    "start": 234.666667,
+    "duration": 9.266667
+  },
+  {
+    "id": "P9",
+    "chapter": "Plate",
+    "text": "See “Please check”? The matrix and sample dilutions still need your attention. You can inspect each replacement before you commit.",
+    "start": 243.933333,
+    "duration": 8.1
+  },
+  {
+    "id": "P10",
+    "chapter": "Plate",
+    "text": "Try Accept all. That saves the panel, standard layout and sample assignments together. Notice the warning about missing dilution factors.",
+    "start": 252.033333,
+    "duration": 8.1
+  },
+  {
+    "id": "P11",
+    "chapter": "Plate",
+    "text": "One Undo takes the whole set back. Watch the analyte and top standard clear.",
+    "start": 260.133333,
+    "duration": 5.733333
+  },
+  {
+    "id": "P12",
+    "chapter": "Plate",
+    "text": "Here’s where you can resume a saved session. Now open the demonstration plate for a complete map.",
+    "start": 265.866667,
+    "duration": 6.933333
+  },
+  {
+    "id": "P13",
+    "chapter": "Plate",
+    "text": "Find your standards in blue. Pick a sample to see its group and dilution, or calculate a dilution from volumes.",
+    "start": 272.8,
+    "duration": 8.1
+  },
+  {
+    "id": "P14",
+    "chapter": "Plate",
+    "text": "Under Channels, check which detector reads the classification dye and which reads the reporter. Each choice comes with an explanation.",
+    "start": 280.9,
+    "duration": 8.1
+  },
+  {
+    "id": "P15",
+    "chapter": "Plate",
+    "text": "In Panel, compare the peaks with the library, or build a mix. Match every bead to its analyte and lot specific top standard.",
+    "start": 289.0,
+    "duration": 9.266667
+  },
+  {
+    "id": "G1",
+    "chapter": "Gates",
+    "text": "On Gates, scan the wells on shared axes. Switch from scatter to classification to compare the peaks across your plate.",
+    "start": 300.666667,
+    "duration": 8.1
+  },
+  {
+    "id": "G2",
+    "chapter": "Gates",
+    "text": "Back on scatter, open well ay three. Both dark cores sit inside their ovals. Each red band picks out one identity.",
+    "start": 308.766667,
+    "duration": 8.5
+  },
+  {
+    "id": "G3",
+    "chapter": "Gates",
+    "text": "Ask the Assistant to check these gates. It sees the dense cores inside the ovals and recommends no change.",
+    "start": 317.266667,
+    "duration": 7.7
+  },
+  {
+    "id": "G4",
+    "chapter": "Gates",
+    "text": "Now check well eff seven. Can you spot the difference? Both clusters sit above and to the right of their gates.",
+    "start": 324.966667,
+    "duration": 8.5
+  },
+  {
+    "id": "G5",
+    "chapter": "Gates",
+    "text": "The Assistant spots the displacement too. Open What was sent to see the evidence behind this review.",
+    "start": 333.466667,
+    "duration": 6.933333
+  },
+  {
+    "id": "G6",
+    "chapter": "Gates",
+    "text": "You send the scatter plot, classification and reporter plots, instructions and measurements. Your raw files stay out of the request.",
+    "start": 340.4,
+    "duration": 8.1
+  },
+  {
+    "id": "G7",
+    "chapter": "Gates",
+    "text": "Here’s its proposal. Preview the refit. Look for the dashed outlines around the clusters. Your current gates are still in place.",
+    "start": 348.5,
+    "duration": 8.5
+  },
+  {
+    "id": "G8",
+    "chapter": "Gates",
+    "text": "Choose Apply. The program fits the gates to this well, rechecks identities, and shows you which other results changed.",
+    "start": 357.0,
+    "duration": 7.7
+  },
+  {
+    "id": "D1",
+    "chapter": "Signals",
+    "text": "Try the same visual check on gee four. Look at the reporter plots. You can see paired clouds along each row.",
+    "start": 367.1,
+    "duration": 8.5
+  },
+  {
+    "id": "D2",
+    "chapter": "Signals",
+    "text": "This time the model misses the split. It says each row has just one cloud.",
+    "start": 375.6,
+    "duration": 6.133333
+  },
+  {
+    "id": "D3",
+    "chapter": "Signals",
+    "text": "Ask specifically how many clouds it sees per row. Now it reports two. Check that against the measurements.",
+    "start": 381.733333,
+    "duration": 7.3
+  },
+  {
+    "id": "D3a",
+    "chapter": "Signals",
+    "text": "Here are the well measurements that accompany those pictures.",
+    "start": 389.033333,
+    "duration": 3.766667
+  },
+  {
+    "id": "D4",
+    "chapter": "Signals",
+    "text": "On Signals, the reporter trace has two peaks. You can keep the main population, choose a group, or include all beads.",
+    "start": 392.8,
+    "duration": 8.5
+  },
+  {
+    "id": "D5",
+    "chapter": "Signals",
+    "text": "Switch the heat map to bead counts. In bee ten, the signal is visible, but too few beads contributed for a concentration.",
+    "start": 401.3,
+    "duration": 8.9
+  },
+  {
+    "id": "C1",
+    "chapter": "Curves",
+    "text": "Open Curves. Each analyte has its own calibration. Look at that narrow teal strip for interleukin five.",
+    "start": 412.6,
+    "duration": 6.933333
+  },
+  {
+    "id": "C2",
+    "chapter": "Curves",
+    "text": "Ask why the upper limit of quantification is so low. The Assistant points to standard well dee two.",
+    "start": 419.533333,
+    "duration": 7.3
+  },
+  {
+    "id": "C3",
+    "chapter": "Curves",
+    "text": "That point sits well above the curve. Its recovery breaks the run of passing standards. Preview the fit without it.",
+    "start": 426.833333,
+    "duration": 8.1
+  },
+  {
+    "id": "C4",
+    "chapter": "Curves",
+    "text": "The dashed line shows the alternative. You decide whether to exclude the well. Record your reason and choose which curves it affects.",
+    "start": 434.933333,
+    "duration": 8.9
+  },
+  {
+    "id": "C5",
+    "chapter": "Curves",
+    "text": "Here the simulated error affects every analyte. Review the changes, confirm, and watch the range expand.",
+    "start": 443.833333,
+    "duration": 6.533333
+  },
+  {
+    "id": "R1",
+    "chapter": "Results and export",
+    "text": "On Results, compare the concentration in the well with the value adjusted for dilution. Watch the same row change.",
+    "start": 452.766667,
+    "duration": 7.7
+  },
+  {
+    "id": "R2",
+    "chapter": "Results and export",
+    "text": "Switch from replicate means to individual wells. A greater than sign gives you a bound. What about that dagger?",
+    "start": 460.466667,
+    "duration": 7.7
+  },
+  {
+    "id": "R3",
+    "chapter": "Results and export",
+    "text": "Ask the Assistant. The analyte was detected, but the estimate falls below the lower limit of quantification.",
+    "start": 468.166667,
+    "duration": 6.933333
+  },
+  {
+    "id": "R4",
+    "chapter": "Results and export",
+    "text": "Open Plots and pick interleukin ten. You can compare groups and check whether different dilutions agree after adjustment.",
+    "start": 475.1,
+    "duration": 7.3
+  },
+  {
+    "id": "R5",
+    "chapter": "Results and export",
+    "text": "Ask it to compare the stimulated and unstimulated groups. Read each dilution separately. Which samples actually contribute to the medians?",
+    "start": 482.4,
+    "duration": 8.1
+  },
+  {
+    "id": "R6",
+    "chapter": "Results and export",
+    "text": "Only quantifiable samples count here. The stimulated group reads higher. Notice how many unstimulated results fall below the quantifiable range.",
+    "start": 490.5,
+    "duration": 8.1
+  },
+  {
+    "id": "R7",
+    "chapter": "Results and export",
+    "text": "On a separate test plate, a shift in classification makes bead identity uncertain. The program withholds those concentrations and tells you why.",
+    "start": 498.6,
+    "duration": 8.9
+  },
+  {
+    "id": "R8",
+    "chapter": "Results and export",
+    "text": "Back on the demonstration plate, choose Export. Download the workbook, tables or figures. The report keeps open issues visible.",
+    "start": 507.5,
+    "duration": 7.7
+  },
+  {
+    "id": "R9",
+    "chapter": "Results and export",
+    "text": "Read the decision log. You can see the gate change you accepted and the reason you left out a standard.",
+    "start": 515.2,
+    "duration": 8.1
+  },
+  {
+    "id": "E1",
+    "chapter": "Closing",
+    "text": "Pick a result and follow it back. There’s your curve, your signal, and the beads behind the number.",
+    "start": 523.3,
+    "duration": 7.3
+  },
+  {
+    "id": "E2",
+    "chapter": "Closing",
+    "text": "Try it yourself with the demonstration plate in LegendPlex Analyzer.",
+    "start": 530.6,
+    "duration": 5.3
+  }
+]

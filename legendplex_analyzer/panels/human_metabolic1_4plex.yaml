@@ -1,0 +1,14 @@
+name: "LEGENDplex Human Metabolic Panel 1 (4-plex)"
+species: human
+catalog: []
+unit: pg/mL
+standards: {levels: 8, step: 4}
+beads:
+  - {id: A4, size: A, analyte: "Adiponectin", top: 200000}
+  - {id: A5, size: A, analyte: "Adipsin", top: 50000}
+  - {id: B4, size: B, analyte: "Leptin", top: 10000}
+  - {id: B7, size: B, analyte: "Resistin", top: 10000}
+top_note: "The concentration of the top standard differs between lots; enter the values from the certificate of your kit."
+sources:
+  - {title: "beadplexr 0.5.0, R package for multiplex bead assays, panel file legendplex_human_metabolic_panel_1_4-plex.yml", url: "https://gitlab.com/ustervbo/beadplexr/-/blob/master/inst/resources/legendplex_human_metabolic_panel_1_4-plex.yml", licence: "MIT", checked: "2026-12"}
+  - {title: "Open-access article, Frontiers in Immunology (2023), PMC10230950", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10230950/", licence: "CC BY 4.0", checked: "2026-12", note: "States the bead identifier of all four analytes."}

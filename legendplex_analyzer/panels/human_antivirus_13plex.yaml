@@ -1,0 +1,23 @@
+name: "LEGENDplex Human Anti-Virus Response Panel (13-plex)"
+species: human
+catalog: []
+unit: pg/mL
+standards: {levels: 8, step: 4}
+beads:
+  - {id: A4, size: A, analyte: "IL-1β", top: 10000}
+  - {id: A5, size: A, analyte: "IL-6", top: 10000}
+  - {id: A6, size: A, analyte: "TNF-α", top: 10000}
+  - {id: A7, size: A, analyte: "IP-10", top: 10000}
+  - {id: A8, size: A, analyte: "IFN-λ1", top: 10000}
+  - {id: A10, size: A, analyte: "IL-8", top: 10000}
+  - {id: B2, size: B, analyte: "IL-12p70", top: 10000}
+  - {id: B3, size: B, analyte: "IFN-α2", top: 10000}
+  - {id: B4, size: B, analyte: "IFN-λ2/3", top: 50000}
+  - {id: B5, size: B, analyte: "GM-CSF", top: 10000}
+  - {id: B6, size: B, analyte: "IFN-β", top: 10000}
+  - {id: B7, size: B, analyte: "IL-10", top: 10000}
+  - {id: B9, size: B, analyte: "IFN-γ", top: 10000}
+top_note: "The concentration of the top standard differs between lots; enter the values from the certificate of your kit."
+sources:
+  - {title: "beadplexr 0.5.0, R package for multiplex bead assays, panel file legendplex_human_anti-virus_response_panel_13-plex.yml", url: "https://gitlab.com/ustervbo/beadplexr/-/blob/master/inst/resources/legendplex_human_anti-virus_response_panel_13-plex.yml", licence: "MIT", checked: "2026-12"}
+  - {title: "Openly licensed data set with LEGENDplex analysis reports, DOI 10.25442/hku.12858269.v1", url: "https://doi.org/10.25442/hku.12858269.v1", licence: "CC BY-NC 4.0", checked: "2026-12", note: "Analysis reports in the data set give the bead identifier of all 13 analytes, the unit pg/mL, the top standard (C7) and the 1:4 dilution series."}

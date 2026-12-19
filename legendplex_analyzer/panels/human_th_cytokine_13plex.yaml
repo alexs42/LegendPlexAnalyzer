@@ -1,0 +1,25 @@
+name: "LEGENDplex Human Th Cytokine Panel (13-plex)"
+species: human
+catalog: []
+unit: pg/mL
+standards: {levels: 8, step: 4}
+beads:
+  - {id: A4, size: A, analyte: "IL-5"}
+  - {id: A5, size: A, analyte: "IL-13"}
+  - {id: A6, size: A, analyte: "IL-2"}
+  - {id: A7, size: A, analyte: "IL-6"}
+  - {id: A8, size: A, analyte: "IL-9"}
+  - {id: A10, size: A, analyte: "IL-10"}
+  - {id: B2, size: B, analyte: "IFN-γ"}
+  - {id: B3, size: B, analyte: "TNF-α"}
+  - {id: B4, size: B, analyte: "IL-17A"}
+  - {id: B5, size: B, analyte: "IL-17F"}
+  - {id: B6, size: B, analyte: "IL-4"}
+  - {id: B7, size: B, analyte: "IL-21"}
+  - {id: B9, size: B, analyte: "IL-22"}
+top_note: "Enter the concentration of the top standard of every analyte from the certificate of your kit; it differs between lots. The library gives no typical values for this panel."
+note: "This file describes the 13-plex version of the panel, which includes IL-21. A later 12-plex version exists, and its bead identifiers can differ from those listed here; use this file only with the 13-plex kit."
+sources:
+  - {title: "beadplexr 0.5.0, R package for multiplex bead assays, panel file legendplex_human_t_helper_cytokine_panels_13-plex.yml", url: "https://gitlab.com/ustervbo/beadplexr/-/blob/master/inst/resources/legendplex_human_t_helper_cytokine_panels_13-plex.yml", licence: "MIT", checked: "2026-12"}
+  - {title: "Open-access article, Science Immunology (2026), PMC13171165", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13171165/", licence: "CC BY 4.0", checked: "2026-12", note: "Describes a Version 2 of the Human T Helper Cytokine Panel that measures 12 cytokines without IL-21; cited for the existence of the later version only."}
+  - {title: "Open-access article, Cell Reports Medicine (2024), PMC10983114", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983114/", licence: "CC BY-NC-ND 4.0", checked: "2026-12", note: "Uses individual human capture beads with Th panel detection antibodies: IFN-γ on bead B3, TNF-α on B7 and IL-2 on A5, which differ from the 13-plex assignments listed here; the kit version is not stated."}

@@ -1,0 +1,102 @@
+/* Design tokens. Colour follows the physics of the assay:
+   slate = scatter and plate, red ramp = identity (classification dye), amber = reporter signal,
+   teal = concentration, blue = the Assistant (used nowhere else). Status is carried by shape and word, in ink.
+   Every colour below was checked for contrast and colour-vision separation in both themes. */
+
+/* the root size: 16 px at 1440, growing to 19 px at 2304 and wider, times the operator's choice (A-, A, A+) */
+html { font-size: calc(clamp(16px, calc(11px + 0.3472vw), 19px) * var(--text-scale, 1)); }
+
+:root {
+  --font-text: "IBM Plex Sans", system-ui, "Segoe UI", "DejaVu Sans", sans-serif;
+  --font-mono: "IBM Plex Sans", system-ui, "Segoe UI", "DejaVu Sans", sans-serif;
+
+  /* Four type sizes, in rem: the root size grows with the window (16 px at 1440, 19 px at 2304 and wider). */
+  --fs-1: 0.8125rem;  --lh-1: 1.125rem;   /* ticks, captions, table detail */
+  --fs-2: 1rem;       --lh-2: 1.375rem;   /* body, controls */
+  --fs-3: 1.1875rem;  --lh-3: 1.5rem;     /* plot and panel titles */
+  --fs-4: 1.5rem;     --lh-4: 1.875rem;   /* the one large number of a view */
+
+  /* One spacing scale. */
+  --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem; --s5: 1.5rem; --s6: 2rem; --s7: 3rem;
+
+  --top-h: 4rem;
+  --left-w: 17rem;
+  --chain-h: 176px;
+  --radius-s: 3px;
+  --radius-m: 6px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+  --t-fast: 120ms;
+  --t-draw: 200ms;
+}
+
+:root, :root[data-theme="light"] {
+  color-scheme: light;
+  --plane: #f3f5f7;
+  --surface: #ffffff;
+  --raised: #e8ecf0;
+  --hover: #eef1f4;
+  --hair: #dfe4e9;
+  --grid: #eceff2;
+  --rule: #b9c2cb;
+  --ink: #161b20;
+  --ink-2: #56616c;
+  --ink-3: #98a2ac;          /* never text: faint marks and disabled outlines */
+  --on-ink: #ffffff;
+
+  --slate-0: #b3c3d6;        /* gated events, sparse: the blue-grey density ramp of scatter */
+  --slate-1: #66849f;        /* gated events, dense */
+  --slate-out: #d3d8dd;      /* events outside the ovals, lighter and neutral */
+  --slate-well: #dde3e9;     /* plate wells at rest */
+  --slate-std-0: #e3e8ed;    /* standard C0, lightest */
+  --slate-std-7: #2c3a48;    /* standard C7, darkest */
+
+  --amber: #c98200;
+  --amber-wash: rgba(201, 130, 0, .16);
+  --teal: #008074;
+  --teal-wash: rgba(0, 128, 116, .09);
+  --teal-strong: #006a60;    /* teal as text, 6.1:1 on surface */
+  --amber-strong: #8f5c00;   /* amber as text, 6.0:1 on surface */
+  --assist: #2258e5;
+
+  --id-0: oklch(0.785 0.08 4);
+  --id-mid: oklch(0.56 0.185 24);
+  --id-1: oklch(0.30 0.105 350);
+
+  --shadow-pop: 0 6px 24px rgba(22, 27, 32, .14), 0 1px 2px rgba(22, 27, 32, .08);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --plane: #0f1317;
+  --surface: #161b20;
+  --raised: #222a31;
+  --hover: #1c2228;
+  --hair: #283038;
+  --grid: #1e252b;
+  --rule: #46515c;
+  --ink: #e6eaee;
+  --ink-2: #9aa6b2;
+  --ink-3: #5c6874;
+  --on-ink: #0f1317;
+
+  --slate-0: #475768;
+  --slate-1: #a5c1dd;
+  --slate-out: #4b545e;
+  --slate-well: #2a333c;
+  --slate-std-0: #2d3640;
+  --slate-std-7: #c9d3dd;
+
+  --amber: #ebae42;
+  --amber-wash: rgba(235, 174, 66, .16);
+  --teal: #2ab5a6;
+  --teal-wash: rgba(42, 181, 166, .10);
+  --teal-strong: #4fd0c1;
+  --amber-strong: #f0bd5e;
+  --assist: #5c94ff;
+
+  --id-0: oklch(0.93 0.045 4);
+  --id-mid: oklch(0.755 0.15 22);
+  --id-1: oklch(0.585 0.15 352);
+
+  --shadow-pop: 0 8px 28px rgba(0, 0, 0, .5), 0 1px 2px rgba(0, 0, 0, .4);
+}

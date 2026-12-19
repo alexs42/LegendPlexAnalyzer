@@ -1,0 +1,23 @@
+name: "LEGENDplex Human CD8/NK Panel (13-plex)"
+species: human
+catalog: []
+unit: ng/mL
+standards: {levels: 8, step: 4}
+beads:
+  - {id: A4, size: A, analyte: "IL-2", top: 10}
+  - {id: A5, size: A, analyte: "IL-4", top: 10}
+  - {id: A6, size: A, analyte: "IL-10", top: 10}
+  - {id: A7, size: A, analyte: "IL-6", top: 10}
+  - {id: A8, size: A, analyte: "IL-17A", top: 10}
+  - {id: A10, size: A, analyte: "TNF-α", top: 10}
+  - {id: B2, size: B, analyte: "sFas", top: 50}
+  - {id: B3, size: B, analyte: "sFasL", top: 10}
+  - {id: B4, size: B, analyte: "IFN-γ", top: 10}
+  - {id: B5, size: B, analyte: "Granzyme A", top: 10}
+  - {id: B6, size: B, analyte: "Granzyme B", top: 50}
+  - {id: B7, size: B, analyte: "Perforin", top: 10}
+  - {id: B9, size: B, analyte: "Granulysin", top: 50}
+top_note: "The concentration of the top standard differs between lots; enter the values from the certificate of your kit."
+sources:
+  - {title: "beadplexr 0.5.0, R package for multiplex bead assays, panel file legendplex_human_cd8-nk_panel_13-plex.yml", url: "https://gitlab.com/ustervbo/beadplexr/-/blob/master/inst/resources/legendplex_human_cd8-nk_panel_13-plex.yml", licence: "MIT", checked: "2026-12"}
+  - {title: "Open-access article, iScience (2026), PMC12794472", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12794472/", licence: "CC BY-NC 4.0", checked: "2026-12", note: "States the bead identifiers of IL-2 and IFN-γ (2 of 13 beads), used with the standard of this panel."}

@@ -1,0 +1,10 @@
+name: "LEGENDplex Mouse IgE Panel (1-plex)"
+species: mouse
+catalog: []
+unit: pg/mL
+standards: {levels: 8, step: 4}
+beads:
+  - {id: B5, size: B, analyte: "IgE"}
+top_note: "Enter the concentration of the top standard of every analyte from the certificate of your kit; it differs between lots. The library gives no typical values for this panel."
+sources:
+  - {title: "beadplexr 0.5.0, R package for multiplex bead assays, panel file legendplex_mouse_ige_panel_1-plex.yml", url: "https://gitlab.com/ustervbo/beadplexr/-/blob/master/inst/resources/legendplex_mouse_ige_panel_1-plex.yml", licence: "MIT", checked: "2026-12"}

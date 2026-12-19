@@ -1,0 +1,22 @@
+# Recent open-weight models that read images, offered first in the OpenRouter model list.
+# A model is shown only while the live OpenRouter list still contains its identifier and states that it accepts
+# images. The note is shown beside the model name.
+models:
+  - id: deepseek/deepseek-v4.1-flash-1214
+    note: Fast and inexpensive; a good first choice for reviewing many wells.
+  - id: z-ai/glm-5.4
+    note: Strong at reading plots; always thinks, so answers take longer.
+  - id: z-ai/glm-5.3-flash
+    note: Small and fast member of the GLM family; always thinks.
+  - id: qwen/qwen3.8-27b
+    note: Mid-sized model that can also be run on a local server.
+  - id: thinkingmachines/inkling-2-mini
+    note: Small model with a wide choice of thinking levels.
+  - id: moonshotai/kimi-k3.1-pro
+    note: Large model; slower and more expensive per answer.
+  - id: minimax/minimax-m4
+    note: Large model that always thinks.
+  - id: mistralai/mistral-large-4-0
+    note: Large general model.
+  - id: nvidia/nemotron-3.5-super-vl
+    note: Vision-language model; thinking can only be switched on or off.

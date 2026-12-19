@@ -1,0 +1,116 @@
+<!doctype html><html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LegendPlex Analyzer · First cut</title>
+<style>
+@font-face{font-family:Plex;src:url("work/plex400.ttf")}
+@font-face{font-family:Plex;font-weight:600;src:url("work/plex600.ttf")}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.4 Plex,system-ui,sans-serif;color:#f4f8fd;background:#070d1a}
+button,a{color:inherit;font:inherit;cursor:pointer}
+button{background:none;border:0}
+a:hover,button:hover{color:#53ead3}
+:focus-visible{outline:3px solid #ffd23f}
+header,header nav,.tools,.pair,header strong{display:flex;align-items:center;gap:18px}
+header,.tools{justify-content:space-between}
+header{padding:17px 2.3vw;border-bottom:1px solid #233654;flex-wrap:wrap}
+header strong{font-size:21px;gap:10px}
+header span{font-size:16px;color:#9fd0ff;margin-left:8px;font-weight:400}
+header nav{font-size:15px;color:#b8c7dc}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,26vw,440px);gap:2.2vw;max-width:2180px;margin:0 auto;padding:20px 2.3vw}
+.stage{aspect-ratio:16/9;width:100%;box-shadow:0 0 0 1px #233654;background:#0b1629}
+video,img{width:100%;height:100%;display:block;object-fit:contain}
+.transport{display:flex;align-items:center;gap:12px;padding-top:14px}
+.transport button{font-size:16px;min-width:62px;background:#142e40;border-radius:5px;padding:6px 10px}
+.transport input{flex:1;min-width:60px;cursor:pointer;accent-color:#2ee6cc}
+.stage:fullscreen{background:#070d1a}
+[hidden]{display:none!important}
+.pair{gap:0;background:#132541;padding:3px;border-radius:6px}
+.tools{padding:14px 0;gap:8px;flex-wrap:wrap}
+.tools button{padding:6px 13px;border-radius:4px;font-size:15px}
+.tools button.selected{background:#2ee6cc;color:#031b22;font-weight:600}
+.tools button:disabled{opacity:.38;cursor:default;color:#d0dbe8}
+output,time,#scene{font-variant-numeric:tabular-nums}
+output{font-size:16px;color:#9fd0ff;padding:0 8px}
+#scene{font-size:16px;color:#2ee6cc;font-weight:600;margin:10px 0 4px}
+#direction{font-size:18px;margin:0;color:#dce7f6}
+#list{overflow-y:auto;max-height:calc(100vh - 112px);scrollbar-color:#314b6d #070d1a;padding-right:11px}
+h2{font-size:18px;letter-spacing:.01em;padding:9px 11px;margin:0;background:#0c1a30;position:sticky;top:0}
+#list button{display:grid;grid-template-columns:56px auto;gap:7px;line-height:1.33;font-size:15px;text-align:left;padding:13px 10px;width:100%;border-left:3px solid transparent;border-bottom:1px solid #1d2c45}
+#list time{display:flex;flex-direction:column;color:#9fd0ff;font-size:14px}
+#list b{font-size:13px;color:#9caec6}
+#list button.active{border-left-color:#2ee6cc;background:#142e40}
+#list button.active time,#list button.active b{color:#2ee6cc}
+@media(max-width:900px){main{grid-template-columns:1fr}header nav{gap:12px}header{gap:7px}#list{max-height:54vh}header strong{font-size:17px}.tools button{padding:5px 8px}}
+</style>
+<header>
+<strong><svg width="33" height="32" viewBox="0 0 33 32" aria-hidden="true"><circle cx="10" cy="22" r="8" fill="#ff6b5b"/><circle cx="20" cy="13" r="10" stroke="white" stroke-width="3" fill="#070d1a"/><circle cx="20" cy="13" r="4" fill="#ffd23f"/></svg>LegendPlex Analyzer<span>First cut · Silent</span></strong>
+<nav><a href="out/first_cut.mp4">MP4</a><a href="script.md">Script</a><a href="shotlist.md">Shot list</a><a href="narration.json">Narration</a></nav>
+</header>
+<main>
+<section>
+<div class="stage" id="stage"><video preload="auto" playsinline poster="REVIEW_FRAMES/00m00s.jpg" src="out/first_cut.mp4" id="video"></video><img id="frame" hidden alt="Two-second review still"></div>
+<div class="transport"><button id="play">Play</button><input id="scrub" aria-label="Position" type="range" step="0.033333" max="___LENGTH___" value="0"><button id="expand">Full screen</button></div>
+<div class="tools">
+<div class="pair"><button class="selected" id="motion">Movie</button><button id="stills">Review frames</button></div>
+<div class="pair"><button id="prev" aria-label="Back two seconds">−2 s</button><output id="time"></output><button id="next" aria-label="Forward two seconds">+2 s</button></div>
+</div>
+<p id="scene"></p><p id="direction"></p>
+</section>
+<nav id="list" aria-label="Jump to a narration segment"></nav>
+</main>
+<script>
+const rows=___TIMELINE___, lengthSec=___LENGTH___;
+const q=s=>document.getElementById(s),video=q('video'),list=q('list'),frame=q('frame');
+let still=false,when=0,current=-1,broken=false;
+const two=x=>String(x).padStart(2,'0'),clock=t=>two(Math.floor(t/60))+':'+two(Math.floor(t%60));
+const buttons=rows.map(([start,id,ch,text],i)=>{
+ if(!i||ch!==rows[i-1][2]){
+  let h=document.createElement('h2');h.textContent=ch;list.append(h);
+ }
+ let b=document.createElement('button'),a=document.createElement('time'),tag=document.createElement('b'),label=document.createElement('span');
+ b.dataset.cue=id;a.textContent=clock(start);tag.textContent=id;a.append(tag);label.textContent=text;b.append(a,label);
+ b.onclick=()=>seek(still?Math.ceil(start/2)*2:start+.001);
+ list.append(b);return b;
+});
+function update(t){
+ when=t;q('time').textContent=clock(t)+' / '+clock(Math.round(lengthSec));q('scrub').value=t;
+ q('prev').disabled=t<=0;q('next').disabled=t>=(still?Math.floor(lengthSec/2)*2:lengthSec-.06);
+ let i=rows.findLastIndex(row=>row[0]<=t);if(i<0)i=0;
+ let row=rows[i],shot=row[4].filter(s=>s[0]<=t).at(-1)||row[4][0];
+ q('direction').textContent=shot[1];
+ if(current===i)return;
+ q('scene').textContent=row[2]+'   /   '+row[1]+'   ·   '+clock(row[0]);
+ if(current>=0)buttons[current].classList.remove('active');
+ let b=buttons[i];b.classList.add('active');current=i;
+ if(b.offsetTop-list.offsetTop-list.scrollTop>list.clientHeight-b.offsetHeight-20 || b.offsetTop-list.offsetTop-list.scrollTop<48)list.scrollTop=b.offsetTop-list.offsetTop-75;
+}
+function seek(t){
+ t=Math.min(Math.max(t,0),lengthSec-.04);
+ if(still){
+   t=2*Math.min(Math.floor(lengthSec/2),Math.round(t/2));frame.src='REVIEW_FRAMES/'+clock(t).replace(':','m')+'s.jpg';
+   frame.alt='Frame at '+clock(t);
+ }else video.currentTime=t;
+ update(t);
+}
+function mode(v){
+ video.pause();still=v;video.hidden=still;frame.hidden=!still;q('play').hidden=v;q('scrub').step=v?2:1/30;
+ q('motion').classList.toggle('selected',!v);q('stills').classList.toggle('selected',v);
+ seek(v&&current>=0&&2*Math.round(when/2)<rows[current][0]?2*Math.ceil(when/2):when);
+}
+q('scrub').oninput=()=>seek(Number(q('scrub').value));
+q('play').onclick=video.onclick=()=>{if(!still){if(video.paused)video.play();else video.pause()}};
+video.onplay=()=>q('play').textContent='Pause';video.onpause=()=>q('play').textContent='Play';
+q('expand').onclick=()=>q('stage').requestFullscreen();
+document.onkeydown=e=>{
+ if(e.target.tagName==='INPUT')return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();seek(when+(e.key==='ArrowRight'?2:-2))}
+ if(e.code==='Space'&&(document.fullscreenElement||e.target===document.body)){e.preventDefault();q('play').click()}
+};
+q('motion').onclick=()=>{if(broken)location.href='out/first_cut.mp4';else mode(false)};
+q('stills').onclick=()=>mode(true);
+q('prev').onclick=()=>seek(when-2);q('next').onclick=()=>seek(when+2);
+video.ontimeupdate=()=>{if(!still)update(video.currentTime)};
+video.onerror=()=>{broken=true;q('motion').textContent='Open MP4';mode(true)};
+update(0);
+if(video.error)video.onerror();
+</script></html>

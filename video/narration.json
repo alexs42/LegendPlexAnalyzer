@@ -1,0 +1,538 @@
+[
+  {
+    "id": "O1",
+    "chapter": "LegendPlex Analyzer",
+    "display": "Can you trust a concentration when the gate misses the beads?",
+    "spoken": "Can you trust a concentration when the gate misses the beads?",
+    "start": 0.0,
+    "duration": 3.9
+  },
+  {
+    "id": "O2",
+    "chapter": "LegendPlex Analyzer",
+    "display": "Follow the signal through LegendPlex Analyzer, and see how you can put the Assistant to work.",
+    "spoken": "Follow the signal through LegendPlex Analyzer, and see how you can put the Assistant to work.",
+    "start": 3.9,
+    "duration": 6.1
+  },
+  {
+    "id": "A1",
+    "chapter": "The assay",
+    "display": "Imagine holding a whole panel of protein measurements in a single well. How do you tell them apart?",
+    "spoken": "Imagine holding a whole panel of protein measurements in a single well. How do you tell them apart?",
+    "start": 11.9,
+    "duration": 6.9
+  },
+  {
+    "id": "A2",
+    "chapter": "The assay",
+    "display": "Start with size. Here you have small beads and large beads, each with different levels of red classification dye.",
+    "spoken": "Start with size. Here you have small beads and large beads, each with different levels of red classification dye.",
+    "start": 18.8,
+    "duration": 7.3
+  },
+  {
+    "id": "A3",
+    "chapter": "The assay",
+    "display": "Together, size and brightness give you a bead code. Your kit tells you which analyte goes with that code.",
+    "spoken": "Together, size and brightness give you a bead code. Your kit tells you which analyte goes with that code.",
+    "start": 26.1,
+    "duration": 7.5
+  },
+  {
+    "id": "A4",
+    "chapter": "The assay",
+    "display": "Look closer. Each bead population carries a capture antibody for its own target. Watch the analyte bind.",
+    "spoken": "Look closer. Each bead population carries a capture antibody for its own target. Watch the analyte bind.",
+    "start": 33.6,
+    "duration": 6.6
+  },
+  {
+    "id": "A5",
+    "chapter": "The assay",
+    "display": "A biotinylated detection antibody binds a second site on the captured analyte. Now you have a sandwich.",
+    "spoken": "A biotinylated detection antibody binds a second site on the captured analyte. Now you have a sandwich.",
+    "start": 40.2,
+    "duration": 7.266667
+  },
+  {
+    "id": "A6",
+    "chapter": "The assay",
+    "display": "Streptavidin coupled to phycoerythrin binds the biotin. The more analyte you capture, the brighter the reporter signal.",
+    "spoken": "Streptavidin coupled to phycoerythrin binds the biotin. The more analyte you capture, the brighter the reporter signal.",
+    "start": 47.466667,
+    "duration": 8.4
+  },
+  {
+    "id": "A7",
+    "chapter": "The assay",
+    "display": "As each bead passes through the cytometer, you use forward and side scatter to separate the size classes.",
+    "spoken": "As each bead passes through the cytometer, you use forward and side scatter to separate the size classes.",
+    "start": 55.866667,
+    "duration": 6.9
+  },
+  {
+    "id": "A8",
+    "chapter": "The assay",
+    "display": "Within each size, the classification dye gives you identity. The reporter tells you how much analyte that bead bound.",
+    "spoken": "Within each size, the classification dye gives you identity. The reporter tells you how much analyte that bead bound.",
+    "start": 62.766667,
+    "duration": 7.5
+  },
+  {
+    "id": "B1",
+    "chapter": "The statistics",
+    "display": "Take the beads of one identity in one well. Line them up by reporter brightness, and a distribution takes shape.",
+    "spoken": "Take the beads of one identity in one well. Line them up by reporter brightness, and a distribution takes shape.",
+    "start": 72.166667,
+    "duration": 7.6
+  },
+  {
+    "id": "B2",
+    "chapter": "The statistics",
+    "display": "For a compact population like this, you normally use the median of the main group. Half the readings sit on either side.",
+    "spoken": "For a compact population like this, you normally use the median of the main group. Half the readings sit on either side.",
+    "start": 79.766667,
+    "duration": 8.133333
+  },
+  {
+    "id": "B3",
+    "chapter": "The statistics",
+    "display": "To turn that signal into a concentration, you need standards from this plate. Each standard well contributes its own point.",
+    "spoken": "To turn that signal into a concentration, you need standards from this plate. Each standard well contributes its own point.",
+    "start": 87.9,
+    "duration": 7.7
+  },
+  {
+    "id": "B4",
+    "chapter": "The statistics",
+    "display": "Fit a four-parameter logistic curve. On a logarithmic concentration axis, you can see its symmetric rise between the plateaus.",
+    "spoken": "Fit a four parameter logistic curve. On a logarithmic concentration axis, you can see its symmetric rise between the plateaus.",
+    "start": 95.6,
+    "duration": 8.0
+  },
+  {
+    "id": "B5",
+    "chapter": "The statistics",
+    "display": "A five-parameter curve can bend asymmetrically. With enough levels, an F-test helps the program choose between the fits.",
+    "spoken": "A five parameter curve can bend asymmetrically. With enough levels, an F test helps the program choose between the fits.",
+    "start": 103.6,
+    "duration": 7.9
+  },
+  {
+    "id": "B6",
+    "chapter": "The statistics",
+    "display": "Now bring back your sample. Trace its signal across to the fitted curve, then drop straight down to read the concentration.",
+    "spoken": "Now bring back your sample. Trace its signal across to the fitted curve, then drop straight down to read the concentration.",
+    "start": 111.5,
+    "duration": 8.0
+  },
+  {
+    "id": "B7",
+    "chapter": "The statistics",
+    "display": "How low can you go? The estimated limit of detection tells you when a signal can be distinguished from blank noise.",
+    "spoken": "How low can you go? The estimated limit of detection tells you when a signal can be distinguished from blank noise.",
+    "start": 119.5,
+    "duration": 7.6
+  },
+  {
+    "id": "B8",
+    "chapter": "The statistics",
+    "display": "Quantification asks more. Standard recovery and predicted precision help set the lower and upper limits of the range you see in teal.",
+    "spoken": "Quantification asks more. Standard recovery and predicted precision help set the lower and upper limits of the range you see in teal.",
+    "start": 127.1,
+    "duration": 8.4
+  },
+  {
+    "id": "B9",
+    "chapter": "The statistics",
+    "display": "Finally, multiply the concentration in the well by your dilution factor. That gives you the estimate for the original sample.",
+    "spoken": "Finally, multiply the concentration in the well by your dilution factor. That gives you the estimate for the original sample.",
+    "start": 135.5,
+    "duration": 7.6
+  },
+  {
+    "id": "S1",
+    "chapter": "Opening a plate",
+    "display": "You can run LegendPlex Analyzer in your browser, on your computer. Everything you see here uses simulated plates.",
+    "spoken": "You can run LegendPlex Analyzer in your browser, on your computer. Everything you see here uses simulated plates.",
+    "start": 145.0,
+    "duration": 7.3
+  },
+  {
+    "id": "S2",
+    "chapter": "Opening a plate",
+    "display": "Put the files for one plate in a folder, with one file per well. You can drop them here, or enter the path.",
+    "spoken": "Put the files for one plate in a folder, with one file per well. You can drop them here, or enter the path.",
+    "start": 152.3,
+    "duration": 9.7
+  },
+  {
+    "id": "S3",
+    "chapter": "Opening a plate",
+    "display": "Open the files. Here the program finds a single classification peak. That fits a kit for one analyte.",
+    "spoken": "Open the files. Here the program finds a single classification peak. That fits a kit for one analyte.",
+    "start": 162.0,
+    "duration": 6.6
+  },
+  {
+    "id": "P1",
+    "chapter": "Plate",
+    "display": "Your map is still empty. You could import a layout, or you can switch on the optional Assistant.",
+    "spoken": "Your map is still empty. You could import a layout, or you can switch on the optional Assistant.",
+    "start": 170.5,
+    "duration": 7.1
+  },
+  {
+    "id": "P2",
+    "chapter": "Plate",
+    "display": "Check the badge. This model runs locally. On Plate, you send text, including sample labels. Keep personal details out of chat.",
+    "spoken": "Check the badge. This model runs locally. On Plate, you send text, including sample labels. Keep personal details out of chat.",
+    "start": 177.6,
+    "duration": 8.9
+  },
+  {
+    "id": "P3",
+    "chapter": "Plate",
+    "display": "Tell it what kit you used. Watch what happens when you type that you only measured IL-6.",
+    "spoken": "Tell it what kit you used. Watch what happens when you type that you only measured interleukin six.",
+    "start": 186.5,
+    "duration": 7.5
+  },
+  {
+    "id": "P4",
+    "chapter": "Plate",
+    "display": "The files can’t tell you a bead code from a lone peak. You need that assignment from your kit.",
+    "spoken": "The files can’t tell you a bead code from a lone peak. You need that assignment from your kit.",
+    "start": 194.0,
+    "duration": 7.933333
+  },
+  {
+    "id": "P5",
+    "chapter": "Plate",
+    "display": "Give just the top standard, 10 ng/mL. Ask for pg/mL.",
+    "spoken": "Give just the top standard, ten nanograms per milliliter. Ask for picograms per milliliter.",
+    "start": 201.933333,
+    "duration": 6.6
+  },
+  {
+    "id": "P6",
+    "chapter": "Plate",
+    "display": "Check the conversion in the draft. 10,000 pg/mL. The bead code is still missing.",
+    "spoken": "Check the conversion in the draft. Ten thousand picograms per milliliter. The bead code is still missing.",
+    "start": 208.533333,
+    "duration": 8.5
+  },
+  {
+    "id": "P7",
+    "chapter": "Plate",
+    "display": "Now give the code. IL-6 is on bead B4. Put duplicate standards in columns 1 and 2, with blanks in row A.",
+    "spoken": "Now give the code. Interleukin six is on bead B four. Put duplicate standards in columns one and two, with blanks in row A.",
+    "start": 217.033333,
+    "duration": 11.2
+  },
+  {
+    "id": "P8",
+    "chapter": "Plate",
+    "display": "Check the blue fields against your lot certificate. Earlier values appear beside the messages that supplied them.",
+    "spoken": "Check the blue fields against your lot certificate. Earlier values appear beside the messages that supplied them.",
+    "start": 228.233333,
+    "duration": 8.4
+  },
+  {
+    "id": "P9",
+    "chapter": "Plate",
+    "display": "The Assistant asks about the sample matrix. Accept all applies only the values read from your last message.",
+    "spoken": "The Assistant asks about the sample matrix. Accept all applies only the values read from your last message.",
+    "start": 236.633333,
+    "duration": 8.7
+  },
+  {
+    "id": "P10",
+    "chapter": "Plate",
+    "display": "Values from before your last message are kept only when you say so. Choose Keep for the top standard, then Keep all for the rest.",
+    "spoken": "Values from before your last message are kept only when you say so. Choose Keep for the top standard, then Keep all for the rest.",
+    "start": 245.333333,
+    "duration": 12.0
+  },
+  {
+    "id": "P11",
+    "chapter": "Plate",
+    "display": "Choose Accept all again to save the completed panel. Undo reverses just that batch. The standards stay in place.",
+    "spoken": "Choose Accept all again to save the completed panel. Undo reverses just that batch. The standards stay in place.",
+    "start": 257.333333,
+    "duration": 9.7
+  },
+  {
+    "id": "P12",
+    "chapter": "Plate",
+    "display": "Here’s where you can resume a saved session. Now open the demonstration plate for a complete map.",
+    "spoken": "Here’s where you can resume a saved session. Now open the demonstration plate for a complete map.",
+    "start": 267.033333,
+    "duration": 7.2
+  },
+  {
+    "id": "P13",
+    "chapter": "Plate",
+    "display": "Find your standards in blue. Pick a sample to see its group and dilution, or calculate a dilution from volumes.",
+    "spoken": "Find your standards in blue. Pick a sample to see its group and dilution, or calculate a dilution from volumes.",
+    "start": 274.233333,
+    "duration": 8.366667
+  },
+  {
+    "id": "P14",
+    "chapter": "Plate",
+    "display": "Under Channels, check which detector reads the classification dye and which reads the reporter. Each choice comes with an explanation.",
+    "spoken": "Under Channels, check which detector reads the classification dye and which reads the reporter. Each choice comes with an explanation.",
+    "start": 282.6,
+    "duration": 7.8
+  },
+  {
+    "id": "P15",
+    "chapter": "Plate",
+    "display": "In Panel, compare the peaks with the library, or build a mix. Match every bead to its analyte and lot-specific top standard.",
+    "spoken": "In Panel, compare the peaks with the library, or build a mix. Match every bead to its analyte and lot specific top standard.",
+    "start": 290.4,
+    "duration": 9.2
+  },
+  {
+    "id": "G1",
+    "chapter": "Gates",
+    "display": "On Gates, scan the wells on shared axes. Switch from scatter to classification to compare the peaks across your plate.",
+    "spoken": "On Gates, scan the wells on shared axes. Switch from scatter to classification to compare the peaks across your plate.",
+    "start": 301.5,
+    "duration": 8.2
+  },
+  {
+    "id": "G2",
+    "chapter": "Gates",
+    "display": "Back on scatter, open well A3. Both dark cores sit inside their ovals. Each red band picks out one identity.",
+    "spoken": "Back on scatter, open well A three. Both dark cores sit inside their ovals. Each red band picks out one identity.",
+    "start": 309.7,
+    "duration": 9.2
+  },
+  {
+    "id": "G3",
+    "chapter": "Gates",
+    "display": "Ask the Assistant to check these gates. It sees the dense cores inside the ovals and recommends no change.",
+    "spoken": "Ask the Assistant to check these gates. It sees the dense cores inside the ovals and recommends no change.",
+    "start": 318.9,
+    "duration": 9.4
+  },
+  {
+    "id": "G4",
+    "chapter": "Gates",
+    "display": "Now check well F7. Can you spot the difference? Both clusters sit above and to the right of their gates.",
+    "spoken": "Now check well F seven. Can you spot the difference? Both clusters sit above and to the right of their gates.",
+    "start": 328.3,
+    "duration": 9.0
+  },
+  {
+    "id": "G5",
+    "chapter": "Gates",
+    "display": "The Assistant spots the displacement too. Open What was sent to see the evidence behind this review.",
+    "spoken": "The Assistant spots the displacement too. Open What was sent to see the evidence behind this review.",
+    "start": 337.3,
+    "duration": 9.433333
+  },
+  {
+    "id": "G6",
+    "chapter": "Gates",
+    "display": "You send the scatter plot, classification and reporter plots, instructions and measurements. Your raw files stay out of the request.",
+    "spoken": "You send the scatter plot, classification and reporter plots, instructions and measurements. Your raw files stay out of the request.",
+    "start": 346.733333,
+    "duration": 10.1
+  },
+  {
+    "id": "G7",
+    "chapter": "Gates",
+    "display": "Here’s its proposal. Preview the refit. Look for the dashed outlines around the clusters. Your current gates are still in place.",
+    "spoken": "Here’s its proposal. Preview the refit. Look for the dashed outlines around the clusters. Your current gates are still in place.",
+    "start": 356.833333,
+    "duration": 8.5
+  },
+  {
+    "id": "G8",
+    "chapter": "Gates",
+    "display": "Choose Apply. The program fits the gates to this well, rechecks identities, and shows you which other results changed.",
+    "spoken": "Choose Apply. The program fits the gates to this well, rechecks identities, and shows you which other results changed.",
+    "start": 365.333333,
+    "duration": 8.6
+  },
+  {
+    "id": "D1",
+    "chapter": "Signals",
+    "display": "Try the same visual check on G4. Look at the reporter plots. You can see paired clouds along each row.",
+    "spoken": "Try the same visual check on G four. Look at the reporter plots. You can see paired clouds along each row.",
+    "start": 375.833333,
+    "duration": 8.033333
+  },
+  {
+    "id": "D2",
+    "chapter": "Signals",
+    "display": "This time the model misses the split. It says each row has just one cloud.",
+    "spoken": "This time the model misses the split. It says each row has just one cloud.",
+    "start": 383.866667,
+    "duration": 6.8
+  },
+  {
+    "id": "D3",
+    "chapter": "Signals",
+    "display": "Ask specifically how many clouds it sees per row. Now it reports two. Check that against the measurements.",
+    "spoken": "Ask specifically how many clouds it sees per row. Now it reports two. Check that against the measurements.",
+    "start": 390.666667,
+    "duration": 10.4
+  },
+  {
+    "id": "D3a",
+    "chapter": "Signals",
+    "display": "Here are the well measurements that accompany those pictures.",
+    "spoken": "Here are the well measurements that accompany those pictures.",
+    "start": 401.066667,
+    "duration": 4.9
+  },
+  {
+    "id": "D4",
+    "chapter": "Signals",
+    "display": "On Signals, the reporter trace has two peaks. You can keep the main population, choose a group, or include all beads.",
+    "spoken": "On Signals, the reporter trace has two peaks. You can keep the main population, choose a group, or include all beads.",
+    "start": 405.966667,
+    "duration": 8.633333
+  },
+  {
+    "id": "D5",
+    "chapter": "Signals",
+    "display": "Switch the heat map to bead counts. In B10, the signal is visible, but too few beads contributed for a concentration.",
+    "spoken": "Switch the heat map to bead counts. In B ten, the signal is visible, but too few beads contributed for a concentration.",
+    "start": 414.6,
+    "duration": 9.166667
+  },
+  {
+    "id": "C1",
+    "chapter": "Curves",
+    "display": "Open Curves. Each analyte has its own calibration. Look at that narrow teal strip for IL-5.",
+    "spoken": "Open Curves. Each analyte has its own calibration. Look at that narrow teal strip for interleukin five.",
+    "start": 425.666667,
+    "duration": 7.5
+  },
+  {
+    "id": "C2",
+    "chapter": "Curves",
+    "display": "Ask why the upper limit of quantification is so low. The Assistant points to standard well D2.",
+    "spoken": "Ask why the upper limit of quantification is so low. The Assistant points to standard well D two.",
+    "start": 433.166667,
+    "duration": 10.5
+  },
+  {
+    "id": "C3",
+    "chapter": "Curves",
+    "display": "That point sits well above the curve. Its recovery breaks the run of passing standards. The grey dashes show the fit without it.",
+    "spoken": "That point sits well above the curve. Its recovery breaks the run of passing standards. The grey dashes show the fit without it.",
+    "start": 443.666667,
+    "duration": 10.3
+  },
+  {
+    "id": "C4",
+    "chapter": "Curves",
+    "display": "Preview highlights that fit in blue. You decide whether to exclude the well. Record your reason and choose which curves it affects.",
+    "spoken": "Preview highlights that fit in blue. You decide whether to exclude the well. Record your reason and choose which curves it affects.",
+    "start": 453.966667,
+    "duration": 10.9
+  },
+  {
+    "id": "C5",
+    "chapter": "Curves",
+    "display": "Here the simulated error affects every analyte. Review the changes, confirm, and watch the range expand.",
+    "spoken": "Here the simulated error affects every analyte. Review the changes, confirm, and watch the range expand.",
+    "start": 464.866667,
+    "duration": 9.4
+  },
+  {
+    "id": "R1",
+    "chapter": "Results and export",
+    "display": "On Results, compare the concentration in the well with the value adjusted for dilution. Watch the same row change.",
+    "spoken": "On Results, compare the concentration in the well with the value adjusted for dilution. Watch the same row change.",
+    "start": 476.166667,
+    "duration": 8.433333
+  },
+  {
+    "id": "R2",
+    "chapter": "Results and export",
+    "display": "Switch from replicate means to individual wells. A greater-than sign gives you a bound. What about that dagger?",
+    "spoken": "Switch from replicate means to individual wells. A greater than sign gives you a bound. What about that dagger?",
+    "start": 484.6,
+    "duration": 6.6
+  },
+  {
+    "id": "R3",
+    "chapter": "Results and export",
+    "display": "Ask the Assistant. The analyte was detected, but the estimate falls below the lower limit of quantification.",
+    "spoken": "Ask the Assistant. The analyte was detected, but the estimate falls below the lower limit of quantification.",
+    "start": 491.2,
+    "duration": 9.0
+  },
+  {
+    "id": "R4",
+    "chapter": "Results and export",
+    "display": "Open Plots and pick IL-10. You can compare groups and check whether different dilutions agree after adjustment.",
+    "spoken": "Open Plots and pick interleukin ten. You can compare groups and check whether different dilutions agree after adjustment.",
+    "start": 500.2,
+    "duration": 8.2
+  },
+  {
+    "id": "R5",
+    "chapter": "Results and export",
+    "display": "Ask it to compare the stimulated and unstimulated groups. Read each dilution separately. Which samples actually contribute to the medians?",
+    "spoken": "Ask it to compare the stimulated and unstimulated groups. Read each dilution separately. Which samples actually contribute to the medians?",
+    "start": 508.4,
+    "duration": 9.8
+  },
+  {
+    "id": "R6",
+    "chapter": "Results and export",
+    "display": "Only quantifiable samples count here. The stimulated group reads higher. Notice how many unstimulated results fall below the quantifiable range.",
+    "spoken": "Only quantifiable samples count here. The stimulated group reads higher. Notice how many unstimulated results fall below the quantifiable range.",
+    "start": 518.2,
+    "duration": 8.8
+  },
+  {
+    "id": "R7",
+    "chapter": "Results and export",
+    "display": "On a separate test plate, a shift in classification makes bead identity uncertain. The program withholds those concentrations and tells you why.",
+    "spoken": "On a separate test plate, a shift in classification makes bead identity uncertain. The program withholds those concentrations and tells you why.",
+    "start": 527.0,
+    "duration": 9.6
+  },
+  {
+    "id": "R8",
+    "chapter": "Results and export",
+    "display": "Back on the demonstration plate, choose Export. Download the workbook, tables or figures. The report keeps open issues visible.",
+    "spoken": "Back on the demonstration plate, choose Export. Download the workbook, tables or figures. The report keeps open issues visible.",
+    "start": 536.6,
+    "duration": 12.6
+  },
+  {
+    "id": "R9",
+    "chapter": "Results and export",
+    "display": "Read the decision log. You can see the gate change you accepted and the reason you left out a standard.",
+    "spoken": "Read the decision log. You can see the gate change you accepted and the reason you left out a standard.",
+    "start": 549.2,
+    "duration": 8.2
+  },
+  {
+    "id": "E1",
+    "chapter": "Closing",
+    "display": "The mean includes both wells. Follow A7 alone, from its adjusted concentration back to the curve, the signal and the beads.",
+    "spoken": "The mean includes both wells. Follow A seven alone, from its adjusted concentration back to the curve, the signal and the beads.",
+    "start": 557.4,
+    "duration": 10.8
+  },
+  {
+    "id": "E2",
+    "chapter": "Closing",
+    "display": "Try it yourself with the demonstration plate in LegendPlex Analyzer.",
+    "spoken": "Try it yourself with the demonstration plate in LegendPlex Analyzer.",
+    "start": 568.2,
+    "duration": 5.7
+  }
+]

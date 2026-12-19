@@ -1,0 +1,159 @@
+[
+  {
+    "id": "open",
+    "title": "Cold open",
+    "file": "open.mp3",
+    "segment_ids": [
+      "O1",
+      "O2"
+    ],
+    "text": "Can you trust a concentration when the gate misses the beads? [pause] Follow the signal through LegendPlex Analyzer, and see how you can put the Assistant to work.",
+    "characters": 163
+  },
+  {
+    "id": "assay",
+    "title": "The assay",
+    "file": "assay.mp3",
+    "segment_ids": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8"
+    ],
+    "text": "Imagine holding a whole panel of protein measurements in a single well. How do you tell them apart? [pause] Start with size. Here you have small beads and large beads, each with different levels of red classification dye. [pause] Together, size and brightness give you a bead code. Your kit tells you which analyte goes with that code. [pause] Look closer. Each bead population carries a capture antibody for its own target. Watch the analyte bind. [pause] A biotinylated detection antibody binds a second site on the captured analyte. Now you have a sandwich. [pause] Streptavidin coupled to phycoerythrin binds the biotin. The more analyte you capture, the brighter the reporter signal. [pause] As each bead passes through the cytometer, you use forward and side scatter to separate the size classes. [pause] Within each size, the classification dye gives you identity. The reporter tells you how much analyte that bead bound.",
+    "characters": 928
+  },
+  {
+    "id": "statistics",
+    "title": "The statistics",
+    "file": "statistics.mp3",
+    "segment_ids": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B9"
+    ],
+    "text": "Take the beads of one identity in one well. Line them up by reporter brightness, and a distribution takes shape. [pause] For a compact population like this, you normally use the median of the main group. Half the readings sit on either side. [pause] To turn that signal into a concentration, you need standards from this plate. Each standard well contributes its own point. [pause] Fit a four parameter logistic curve. On a logarithmic concentration axis, you can see its symmetric rise between the plateaus. [pause] A five parameter curve can bend asymmetrically. With enough levels, an F test helps the program choose between the fits. [pause] Now bring back your sample. Trace its signal across to the fitted curve, then drop straight down to read the concentration. [pause] How low can you go? The estimated limit of detection tells you when a signal can be distinguished from blank noise. [pause] Quantification asks more. Standard recovery and predicted precision help set the lower and upper limits of the range you see in teal. [pause] Finally, multiply the concentration in the well by your dilution factor. That gives you the estimate for the original sample.",
+    "characters": 1169
+  },
+  {
+    "id": "opening",
+    "title": "Opening a plate",
+    "file": "opening.mp3",
+    "segment_ids": [
+      "S1",
+      "S2",
+      "S3"
+    ],
+    "text": "You can run LegendPlex Analyzer in your browser, on your computer. Everything you see here uses simulated plates. [pause] Put the files for one plate in a folder, with one file per well. You can drop them here, or enter the path. [pause] Open the files. Here the program finds a single classification peak. That fits a kit for one analyte.",
+    "characters": 339
+  },
+  {
+    "id": "plate",
+    "title": "Plate",
+    "file": "plate.mp3",
+    "segment_ids": [
+      "P1",
+      "P2",
+      "P3",
+      "P4",
+      "P5",
+      "P6",
+      "P7",
+      "P8",
+      "P9",
+      "P10",
+      "P11",
+      "P12",
+      "P13",
+      "P14",
+      "P15"
+    ],
+    "text": "Your map is still empty. You could import a layout, or you can switch on the optional Assistant. [pause] Check the badge. This model runs locally. On Plate, you send text, including sample labels. Keep personal details out of chat. [pause] Tell it what kit you used. Watch what happens when you type that you only measured interleukin six. [pause] The files can’t tell you a bead code from a lone peak. You need that assignment from your kit. [pause] Give just the top standard, ten nanograms per milliliter. Ask for picograms per milliliter. [pause] Check the conversion in the draft. Ten thousand picograms per milliliter. The bead code is still missing. [pause] Now give the code. Interleukin six is on bead B four. Put duplicate standards in columns one and two, with blanks in row A. [pause] Check the blue fields against your lot certificate. Earlier values appear beside the messages that supplied them. [pause] The Assistant asks about the sample matrix. Accept all applies only the values read from your last message. [pause] Values from before your last message are kept only when you say so. Choose Keep for the top standard, then Keep all for the rest. [pause] Choose Accept all again to save the completed panel. Undo reverses just that batch. The standards stay in place. [pause] Here’s where you can resume a saved session. Now open the demonstration plate for a complete map. [pause] Find your standards in blue. Pick a sample to see its group and dilution, or calculate a dilution from volumes. [pause] Under Channels, check which detector reads the classification dye and which reads the reporter. Each choice comes with an explanation. [pause] In Panel, compare the peaks with the library, or build a mix. Match every bead to its analyte and lot specific top standard.",
+    "characters": 1787
+  },
+  {
+    "id": "gates",
+    "title": "Gates",
+    "file": "gates.mp3",
+    "segment_ids": [
+      "G1",
+      "G2",
+      "G3",
+      "G4",
+      "G5",
+      "G6",
+      "G7",
+      "G8"
+    ],
+    "text": "On Gates, scan the wells on shared axes. Switch from scatter to classification to compare the peaks across your plate. [pause] Back on scatter, open well A three. Both dark cores sit inside their ovals. Each red band picks out one identity. [pause] Ask the Assistant to check these gates. It sees the dense cores inside the ovals and recommends no change. [pause] Now check well F seven. Can you spot the difference? Both clusters sit above and to the right of their gates. [pause] The Assistant spots the displacement too. Open What was sent to see the evidence behind this review. [pause] You send the scatter plot, classification and reporter plots, instructions and measurements. Your raw files stay out of the request. [pause] Here’s its proposal. Preview the refit. Look for the dashed outlines around the clusters. Your current gates are still in place. [pause] Choose Apply. The program fits the gates to this well, rechecks identities, and shows you which other results changed.",
+    "characters": 987
+  },
+  {
+    "id": "signals",
+    "title": "Signals",
+    "file": "signals.mp3",
+    "segment_ids": [
+      "D1",
+      "D2",
+      "D3",
+      "D3a",
+      "D4",
+      "D5"
+    ],
+    "text": "Try the same visual check on G four. Look at the reporter plots. You can see paired clouds along each row. [pause] This time the model misses the split. It says each row has just one cloud. [pause] Ask specifically how many clouds it sees per row. Now it reports two. Check that against the measurements. [pause] Here are the well measurements that accompany those pictures. [pause] On Signals, the reporter trace has two peaks. You can keep the main population, choose a group, or include all beads. [pause] Switch the heat map to bead counts. In B ten, the signal is visible, but too few beads contributed for a concentration.",
+    "characters": 628
+  },
+  {
+    "id": "curves",
+    "title": "Curves",
+    "file": "curves.mp3",
+    "segment_ids": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ],
+    "text": "Open Curves. Each analyte has its own calibration. Look at that narrow teal strip for interleukin five. [pause] Ask why the upper limit of quantification is so low. The Assistant points to standard well D two. [pause] That point sits well above the curve. Its recovery breaks the run of passing standards. The grey dashes show the fit without it. [pause] Preview highlights that fit in blue. You decide whether to exclude the well. Record your reason and choose which curves it affects. [pause] Here the simulated error affects every analyte. Review the changes, confirm, and watch the range expand.",
+    "characters": 599
+  },
+  {
+    "id": "results",
+    "title": "Results and export",
+    "file": "results.mp3",
+    "segment_ids": [
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9"
+    ],
+    "text": "On Results, compare the concentration in the well with the value adjusted for dilution. Watch the same row change. [pause] Switch from replicate means to individual wells. A greater than sign gives you a bound. What about that dagger? [pause] Ask the Assistant. The analyte was detected, but the estimate falls below the lower limit of quantification. [pause] Open Plots and pick interleukin ten. You can compare groups and check whether different dilutions agree after adjustment. [pause] Ask it to compare the stimulated and unstimulated groups. Read each dilution separately. Which samples actually contribute to the medians? [pause] Only quantifiable samples count here. The stimulated group reads higher. Notice how many unstimulated results fall below the quantifiable range. [pause] On a separate test plate, a shift in classification makes bead identity uncertain. The program withholds those concentrations and tells you why. [pause] Back on the demonstration plate, choose Export. Download the workbook, tables or figures. The report keeps open issues visible. [pause] Read the decision log. You can see the gate change you accepted and the reason you left out a standard.",
+    "characters": 1182
+  },
+  {
+    "id": "closing",
+    "title": "Closing",
+    "file": "closing.mp3",
+    "segment_ids": [
+      "E1",
+      "E2"
+    ],
+    "text": "The mean includes both wells. Follow A seven alone, from its adjusted concentration back to the curve, the signal and the beads. [pause] Try it yourself with the demonstration plate in LegendPlex Analyzer.",
+    "characters": 205
+  }
+]

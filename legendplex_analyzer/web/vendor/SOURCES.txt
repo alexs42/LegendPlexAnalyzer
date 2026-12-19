@@ -1,0 +1,14 @@
+Browser libraries used by the interface, copied unchanged from their published npm packages except for one
+change: the import statements that name another package ("preact", "preact/hooks", "@preact/signals-core")
+were rewritten to the relative file names in this folder, because the application loads modules without a
+build step and its content security policy does not allow an inline import map.
+
+preact.mjs            preact 11.3.0, dist/preact.mjs           MIT licence, LICENSE-preact.txt
+preact-hooks.mjs      preact 11.3.0, hooks/dist/hooks.mjs      MIT licence, LICENSE-preact.txt
+htm.mjs               htm 3.1.1, dist/htm.mjs                  Apache licence 2.0, LICENSE-htm.txt
+preact-signals.mjs    @preact/signals 2.12.0, dist/signals.mjs MIT licence, LICENSE-preact-signals.txt
+signals-core.mjs      @preact/signals-core 1.15.0              MIT licence, LICENSE-preact-signals-core.txt
+
+Fonts (folder ../fonts): IBM Plex Sans, variable in weight and width, Latin, Latin Extended and Greek subsets,
+from @fontsource-variable/ibm-plex-sans 5.3.1, SIL Open Font License 1.1 (OFL-ibm-plex-sans.txt there); the typeface
+of the browser interface.

@@ -1,0 +1,22 @@
+name: "LEGENDplex Human Adipokine Panel (13-plex)"
+species: human
+catalog: []
+unit: ng/mL
+standards: {levels: 8, step: 4}
+beads:
+  - {id: A4, size: A, analyte: "Adiponectin", top: 200}
+  - {id: A5, size: A, analyte: "Adipsin", top: 50}
+  - {id: A6, size: A, analyte: "RBP4", top: 50}
+  - {id: A7, size: A, analyte: "MCP-1", top: 10}
+  - {id: A8, size: A, analyte: "IL-1β", top: 10}
+  - {id: A10, size: A, analyte: "IP-10", top: 10}
+  - {id: B2, size: B, analyte: "IL-10", top: 10}
+  - {id: B3, size: B, analyte: "IL-8", top: 10}
+  - {id: B4, size: B, analyte: "Leptin", top: 10}
+  - {id: B5, size: B, analyte: "IL-6", top: 10}
+  - {id: B6, size: B, analyte: "IFN-γ", top: 10}
+  - {id: B7, size: B, analyte: "Resistin", top: 10}
+  - {id: B9, size: B, analyte: "TNF-α", top: 10}
+top_note: "The concentration of the top standard differs between lots; enter the values from the certificate of your kit."
+sources:
+  - {title: "beadplexr 0.5.0, R package for multiplex bead assays, panel file legendplex_human_adipokine_panel_13-plex.yml", url: "https://gitlab.com/ustervbo/beadplexr/-/blob/master/inst/resources/legendplex_human_adipokine_panel_13-plex.yml", licence: "MIT", checked: "2026-12"}

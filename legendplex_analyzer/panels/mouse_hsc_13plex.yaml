@@ -1,0 +1,22 @@
+name: "LEGENDplex Mouse HSC Panel (13-plex)"
+species: mouse
+catalog: []
+unit: pg/mL
+standards: {levels: 8, step: 4}
+beads:
+  - {id: A4, size: A, analyte: "IL-34"}
+  - {id: A5, size: A, analyte: "IL-5"}
+  - {id: A6, size: A, analyte: "M-CSF"}
+  - {id: A7, size: A, analyte: "TPO"}
+  - {id: A8, size: A, analyte: "IL-6"}
+  - {id: A10, size: A, analyte: "GM-CSF"}
+  - {id: B2, size: B, analyte: "IL-15"}
+  - {id: B3, size: B, analyte: "TGF-β1"}
+  - {id: B4, size: B, analyte: "IL-3"}
+  - {id: B5, size: B, analyte: "LIF"}
+  - {id: B6, size: B, analyte: "SCF"}
+  - {id: B7, size: B, analyte: "EPO"}
+  - {id: B9, size: B, analyte: "CXCL12 (SDF-1)"}
+top_note: "Enter the concentration of the top standard of every analyte from the certificate of your kit; it differs between lots. The library gives no typical values for this panel."
+sources:
+  - {title: "beadplexr 0.5.0, R package for multiplex bead assays, panel file legendplex_mouse_hsc_panel_13-plex.yml", url: "https://gitlab.com/ustervbo/beadplexr/-/blob/master/inst/resources/legendplex_mouse_hsc_panel_13-plex.yml", licence: "MIT", checked: "2026-12"}

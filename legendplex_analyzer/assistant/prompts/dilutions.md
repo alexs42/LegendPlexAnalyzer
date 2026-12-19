@@ -1,0 +1,3 @@
+Task: suggest dilutions for a repeat measurement.
+
+The facts list the results that lie outside the quantifiable range and the samples measured at several dilutions, with the dilution the rules of the application suggest. Explain to the scientist which samples and analytes would gain from a repeat at another dilution and in which direction (more dilute for results above ULOQ, less dilute for results below LLOQ), keeping in mind that one dilution serves all analytes of a well, so that a dilution good for one analyte may push another out of range. Where the rules already suggest a dilution, refer to it as a fact. Give a finding for each sample that should be repeated. Do not propose actions.

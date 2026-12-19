@@ -1,0 +1,22 @@
+name: "LEGENDplex Human Cytokine Panel 2 (13-plex)"
+species: human
+catalog: []
+unit: pg/mL
+standards: {levels: 8, step: 4}
+beads:
+  - {id: A4, size: A, analyte: "TSLP", top: 10000}
+  - {id: A5, size: A, analyte: "IL-1α", top: 10000}
+  - {id: A6, size: A, analyte: "IL-1β", top: 10000}
+  - {id: A7, size: A, analyte: "GM-CSF", top: 10000}
+  - {id: A8, size: A, analyte: "IFN-α2", top: 10000}
+  - {id: A10, size: A, analyte: "IL-23", top: 10000}
+  - {id: B2, size: B, analyte: "IL-12p40", top: 50000}
+  - {id: B3, size: B, analyte: "IL-12p70", top: 10000}
+  - {id: B4, size: B, analyte: "IL-15", top: 50000}
+  - {id: B5, size: B, analyte: "IL-18", top: 10000}
+  - {id: B6, size: B, analyte: "IL-11", top: 50000}
+  - {id: B7, size: B, analyte: "IL-27", top: 10000}
+  - {id: B9, size: B, analyte: "IL-33", top: 50000}
+top_note: "The concentration of the top standard differs between lots; enter the values from the certificate of your kit."
+sources:
+  - {title: "beadplexr 0.5.0, R package for multiplex bead assays, panel file legendplex_human_cytokine_panel_2_13-plex.yml", url: "https://gitlab.com/ustervbo/beadplexr/-/blob/master/inst/resources/legendplex_human_cytokine_panel_2_13-plex.yml", licence: "MIT", checked: "2026-12"}

@@ -1,0 +1,22 @@
+name: "LEGENDplex Mouse Anti-Virus Response Panel (13-plex)"
+species: mouse
+catalog: []
+unit: pg/mL
+standards: {levels: 8, step: 4}
+beads:
+  - {id: A4, size: A, analyte: "IFN-γ"}
+  - {id: A5, size: A, analyte: "CXCL1 (KC)"}
+  - {id: A6, size: A, analyte: "TNF-α"}
+  - {id: A7, size: A, analyte: "CCL2 (MCP-1)"}
+  - {id: A8, size: A, analyte: "IL-12p70"}
+  - {id: A10, size: A, analyte: "CCL5 (RANTES)"}
+  - {id: B2, size: B, analyte: "IL-1β"}
+  - {id: B3, size: B, analyte: "CXCL10 (IP-10)"}
+  - {id: B4, size: B, analyte: "GM-CSF"}
+  - {id: B5, size: B, analyte: "IL-10"}
+  - {id: B6, size: B, analyte: "IFN-β"}
+  - {id: B7, size: B, analyte: "IFN-α"}
+  - {id: B9, size: B, analyte: "IL-6"}
+top_note: "Enter the concentration of the top standard of every analyte from the certificate of your kit; it differs between lots. The library gives no typical values for this panel."
+sources:
+  - {title: "beadplexr 0.5.0, R package for multiplex bead assays, panel file legendplex_mouse_anti-virus_response_panel_13-plex.yml", url: "https://gitlab.com/ustervbo/beadplexr/-/blob/master/inst/resources/legendplex_mouse_anti-virus_response_panel_13-plex.yml", licence: "MIT", checked: "2026-12"}

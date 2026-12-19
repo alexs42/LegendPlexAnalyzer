@@ -1,0 +1,22 @@
+name: "LEGENDplex Human Growth Factor Panel (13-plex)"
+species: human
+catalog: []
+unit: pg/mL
+standards: {levels: 8, step: 4}
+beads:
+  - {id: A4, size: A, analyte: "Angiopoietin-2", top: 50000}
+  - {id: A5, size: A, analyte: "EGF", top: 10000}
+  - {id: A6, size: A, analyte: "EPO", top: 50000}
+  - {id: A7, size: A, analyte: "FGF-basic", top: 50000}
+  - {id: A8, size: A, analyte: "G-CSF", top: 50000}
+  - {id: A10, size: A, analyte: "GM-CSF", top: 50000}
+  - {id: B2, size: B, analyte: "HGF", top: 50000}
+  - {id: B3, size: B, analyte: "M-CSF", top: 10000}
+  - {id: B4, size: B, analyte: "PDGF-AA", top: 50000}
+  - {id: B5, size: B, analyte: "PDGF-BB", top: 50000}
+  - {id: B6, size: B, analyte: "SCF", top: 10000}
+  - {id: B7, size: B, analyte: "TGF-α", top: 50000}
+  - {id: B9, size: B, analyte: "VEGF", top: 50000}
+top_note: "The concentration of the top standard differs between lots; enter the values from the certificate of your kit."
+sources:
+  - {title: "beadplexr 0.5.0, R package for multiplex bead assays, panel file legendplex_human_growth_factor_panel_13-plex.yml", url: "https://gitlab.com/ustervbo/beadplexr/-/blob/master/inst/resources/legendplex_human_growth_factor_panel_13-plex.yml", licence: "MIT", checked: "2026-12"}
