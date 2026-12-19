@@ -17,7 +17,7 @@ LegendPlex Analyzer 0.1.0 is an internal-use research application developed by t
 
 ## Install and start
 
-This repository holds the source code and the documentation. The desktop packages for Windows and macOS are distributed within the Stanic Lab and are not attached to the releases here, so members of the lab should use a verified copy supplied by the lab. Everyone else can run the application from source, as described at the end of this section. Each route needs a browser with JavaScript enabled. The desktop packages include Python. See [Installation and administration](docs/INSTALLATION-AND-ADMINISTRATION.md) for checksums, first-opening warnings and storage locations.
+Desktop packages for Windows and macOS are attached to the [latest release](https://github.com/alexs42/LegendPlexAnalyzer/releases/latest) together with a file of SHA-256 checksums. The packages are not code-signed, so compare the checksum of a download with that file before opening it, as the release notes describe; members of the Stanic Lab may instead use the copy supplied by the lab. The application also runs from source, as described at the end of this section. Each route needs a browser with JavaScript enabled. The desktop packages include Python. See [Installation and administration](docs/INSTALLATION-AND-ADMINISTRATION.md) for checksums, first-opening warnings and storage locations.
 
 ### Windows 11 on a 64-bit Intel or AMD computer
 
